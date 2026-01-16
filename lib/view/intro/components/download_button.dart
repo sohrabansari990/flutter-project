@@ -10,7 +10,7 @@ class DownloadButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return InkWell(
       onTap: () {
-        launchUrl(Uri.parse('https://drive.google.com/file/d/1HSIe7rdk8VtrAL4DQuybfMHQgDrQ6xNs/view?usp=sharing'));
+        launchUrl(Uri.parse('https://docs.google.com/document/d/1b7yzJr1oWM3AaMQ2J_S3onyKOo7AA4vp4ig7ZY9ehA4/edit?tab=t.0#heading=h.7d3kh236saqs'));
       },
       child: Container(
         alignment: Alignment.center,

@@ -1,3 +1,19 @@
+Press r in the terminal - Hot reload (faster, keeps app state)
+Press R - Hot restart (slower, resets app state)
+Press q - Quit the app cleanly
+
+
+
+Get-Process chrome -ErrorAction SilentlyContinue | Where-Object {$_.MainWindowTitle -like '*Flutter*' -or $_.CommandLine -like '*--disable-extensions*'} | Stop-Process -Force -ErrorAction SilentlyContinue
+
+Remove-Item -Path "build" -Recurse -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 2
+
+
+
+flutter run -d chrome
+
+
+
 # Responsive Flutter Portfolio Application & Website
 
 Thank you for visiting my portfolio website repository. This Flutter-based website serves as a showcase of my skills, projects, certifications, and ways to get in touch with me. The website is designed with a strong focus on responsiveness, ensuring that it looks and works flawlessly across a range of devices, from large desktop screens to compact Android devices.
